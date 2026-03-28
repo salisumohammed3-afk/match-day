@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --color-united-red: #DA291C;
+  --color-united-red-dark: #B71C1C;
+  --color-united-black: #1A1A1A;
+  --color-united-gold: #D4A843;
+  --color-united-bg: #121212;
+  --color-united-card: #1E1E1E;
+  --color-united-card-hover: #252525;
+  --color-united-border: #2A2A2A;
+  --color-united-text: #E0E0E0;
+  --color-united-text-muted: #888888;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-united-bg);
+  color: var(--color-united-text);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
